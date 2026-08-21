@@ -1,0 +1,167 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #dff6ff, #b8e0f2);
+    min-height: 100vh;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    padding: 20px;
+}
+
+.container {
+    background: white;
+    width: 100%;
+    max-width: 700px;
+
+    padding: 30px;
+    border-radius: 20px;
+
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+}
+
+h1 {
+    text-align: center;
+    color: #087ca7;
+    margin-bottom: 10px;
+}
+
+.intro {
+    text-align: center;
+    color: #555;
+    margin-bottom: 25px;
+}
+
+.topo {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 10px;
+
+    font-weight: bold;
+    color: #333;
+}
+
+.barra {
+    width: 100%;
+    height: 12px;
+    background: #ddd;
+    border-radius: 10px;
+    margin-bottom: 25px;
+    overflow: hidden;
+}
+
+#progresso {
+    height: 100%;
+    width: 10%;
+    background: #087ca7;
+    transition: 0.3s;
+}
+
+h2 {
+    margin-bottom: 20px;
+    color: #222;
+}
+
+.alternativa {
+    display: block;
+    width: 100%;
+
+    padding: 15px;
+    margin: 10px 0;
+
+    border: 2px solid #ddd;
+    border-radius: 10px;
+
+    background: white;
+    cursor: pointer;
+
+    text-align: left;
+    font-size: 16px;
+
+    transition: 0.2s;
+}
+
+.alternativa:hover {
+    background: #eefaff;
+    border-color: #087ca7;
+}
+
+.correta {
+    background: #c8f7c5 !important;
+    border-color: #2e8b2e !important;
+}
+
+.errada {
+    background: #ffd1d1 !important;
+    border-color: #d33 !important;
+}
+
+#feedback {
+    min-height: 30px;
+    margin: 15px 0;
+    font-weight: bold;
+}
+
+button {
+    border: none;
+    border-radius: 10px;
+
+    padding: 13px 20px;
+
+    background: #087ca7;
+    color: white;
+
+    font-size: 16px;
+    font-weight: bold;
+
+    cursor: pointer;
+}
+
+button:hover {
+    background: #065d7d;
+}
+
+#proxima {
+    display: none;
+    width: 100%;
+}
+
+#resultado {
+    text-align: center;
+}
+
+#resultado h2 {
+    color: #087ca7;
+}
+
+#resultadoTexto {
+    font-size: 20px;
+    margin: 25px 0;
+    line-height: 1.6;
+}
+
+.escondido {
+    display: none;
+}
+
+@media (max-width: 600px) {
+
+    .container {
+        padding: 20px;
+    }
+
+    h1 {
+        font-size: 24px;
+    }
+
+    .topo {
+        font-size: 14px;
+    }
+}

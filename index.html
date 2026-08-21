@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quiz: O Mistério do pH da Água</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>💧 Quiz: O Mistério do pH da Água</h1>
+
+        <p class="intro">
+            Teste seus conhecimentos de Química, Biologia e Matemática!
+        </p>
+
+        <div id="quiz">
+
+            <div class="topo">
+                <span id="numero">Pergunta 1 de 10</span>
+                <span id="pontuacao">Pontuação: 0</span>
+            </div>
+
+            <div class="barra">
+                <div id="progresso"></div>
+            </div>
+
+            <h2 id="pergunta"></h2>
+
+            <div id="alternativas"></div>
+
+            <p id="feedback"></p>
+
+            <button id="proxima" onclick="proximaPergunta()">
+                Próxima pergunta
+            </button>
+
+        </div>
+
+        <div id="resultado" class="escondido">
+            <h2>🎉 Quiz concluído!</h2>
+
+            <p id="resultadoTexto"></p>
+
+            <button onclick="reiniciarQuiz()">
+                Jogar novamente
+            </button>
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
